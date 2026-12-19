@@ -1,5 +1,5 @@
 # Presentación en Gamma
-
+[LINK GAMMA (https://gamma.app/docs/HIGIENE-Y-SEGURIDAD-LINEA-PREMIUM-h72gs2smuyoxshs)]
 - **Enlace público de Gamma:**
 
 ## Estructura obligatoria (6 láminas)
