@@ -3,13 +3,4 @@
 **Pregunta de mi módulo:**
 
 ## Síntesis
-(Pegá acá el resultado de NotebookLM, ordenado y en tus palabras.)
-
-## Hallazgos clave
-Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
-
-1.
-2.
-3.
-
-## Datos que voy a usar en la planilla
+[[ADJUNTO NOTEBOOK](https://notebook.google.com/notebook/888a1bf4-e838-4adb-93b6-2f60b961a63c)]
