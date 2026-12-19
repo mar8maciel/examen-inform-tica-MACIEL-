@@ -1,7 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
-[ [PRESENTACION] (https://gamma.app/docs/HIGIENE-Y-SEGURIDAD-LINEA-PREMIUM-h72gs2smuyoxshs) ]
+[[PRESENTACION](https://gamma.app/docs/HIGIENE-Y-SEGURIDAD-LINEA-PREMIUM-h72gs2smuyoxshs)]
 ## Estructura obligatoria (6 láminas)
 1. Portada (módulo, nombre, tecnicatura)
 2. Contexto del caso y pregunta del módulo
